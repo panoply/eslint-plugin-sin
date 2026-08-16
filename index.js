@@ -3,7 +3,7 @@ import indent from './rules/indent.js'
 
 const plugin = {
   meta: {
-    name    : 'eslint-plugin-sin',
+    name    : 'eslint-plugin-sinjs',
     version : '0.0.1'
   },
   rules: {

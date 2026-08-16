@@ -1,5 +1,5 @@
 {
-  "name": "eslint-plugin-sin",
+  "name": "eslint-plugin-sinjs",
   "version": "0.0.1",
   "description": "ESLint rules for sin.js - Tagged template call structure and general indentation in one rule",
   "type": "module",

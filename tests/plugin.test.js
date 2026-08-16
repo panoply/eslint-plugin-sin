@@ -6,7 +6,7 @@ import plugin from '../index.js'
 import { fix } from './utils.js'
 
 test('plugin shape', () => {
-  assert.equal(plugin.meta.name, 'eslint-plugin-sin')
+  assert.equal(plugin.meta.name, 'eslint-plugin-sinjs')
   assert.ok(plugin.rules.indent)
   assert.equal(plugin.rules.indent.meta.fixable, 'whitespace')
 })

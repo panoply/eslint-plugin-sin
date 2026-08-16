@@ -1,4 +1,4 @@
-# eslint-plugin-sin
+# eslint-plugin-sinjs
 
 ESLint rules for [sin](https://sinjs.com) codebases.
 
@@ -9,7 +9,7 @@ The main rule, `sin/indent`, is a complete indentation rule. It understands sin'
 This plugin is exposed via the NPM Registry, however please note that sin is still not available for public usage and exists through invitation only.
 
 ```bash
-<sin|npm|pnpm|yarn> install eslint-plugin-sin --save-dev
+<sin|npm|pnpm|yarn> install eslint-plugin-sinjs --save-dev
 ```
 
 > Requires ESLint 9+ (flat configuration).
@@ -19,7 +19,7 @@ This plugin is exposed via the NPM Registry, however please note that sin is sti
 ```js
 // eslint.config.js
 import { defineConfig } from 'eslint/config'
-import sin from 'eslint-plugin-sin'
+import sin from 'eslint-plugin-sinjs'
 
 export default defineConfig(
   {
@@ -37,7 +37,7 @@ Or use the recommended config, which ships sin/indent together with a full set o
 
 ```js
 import { defineConfig } from 'eslint/config'
-import sin from 'eslint-plugin-sin'
+import sin from 'eslint-plugin-sinjs'
 
 export default defineConfig(
   sin.recommended
