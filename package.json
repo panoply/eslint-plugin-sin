@@ -1,0 +1,39 @@
+{
+  "name": "eslint-plugin-sin",
+  "version": "0.0.1",
+  "description": "ESLint rules for sin.js - Tagged template call structure and general indentation in one rule",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "rules"
+  ],
+  "author": {
+    "name": "Νίκος Σαβίδης",
+    "email": "n.savvidis@gmx.com",
+    "url": "https://x.com/niksavvidis"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "repository": "panoply/eslint-plugin-sin",
+  "homepage": "https://github.com/panoply/eslint-plugin-sin",
+  "bugs": "https://github.com/panoply/eslint-plugin-sin/issues",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "sin",
+    "sin.js",
+    "indent",
+    "formatting"
+  ],
+  "peerDependencies": {
+    "eslint": ">=9"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "globals": "^17.11.0"
+  }
+}

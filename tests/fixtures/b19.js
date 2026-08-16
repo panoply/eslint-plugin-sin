@@ -1,0 +1,4 @@
+s(() =>
+  Button({
+    reset: true
+  }))

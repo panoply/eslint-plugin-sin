@@ -1,0 +1,4 @@
+wrap(s(() =>
+  Badge(
+    count
+  )))

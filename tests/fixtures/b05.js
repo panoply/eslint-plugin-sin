@@ -1,0 +1,4 @@
+s((attrs) =>
+  Button({
+    ...attrs
+  }))

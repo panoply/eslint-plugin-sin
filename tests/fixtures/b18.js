@@ -1,0 +1,2 @@
+s(() =>
+  Badge(count))
